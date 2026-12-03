@@ -5,9 +5,7 @@
       <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time>
       <span class="post-category">{{ page.category }}</span>
       <div class="post-tags">
-        {% for tag in page.tags %}
-        <span class="tag">{{ tag }}</span>
-        {% endfor %}
+        {{ tags_html }}
       </div>
     </div>
   </header>
