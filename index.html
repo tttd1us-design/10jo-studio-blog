@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<div class="home">
+  <h2>최신 포스팅</h2>
+  <ul class="post-list">
+    {% for post in site.posts %}
+    <li>
+      <span class="post-date">{{ post.date | date: "%Y-%m-%d" }}</span>
+      <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    </li>
+    {% endfor %}
+  </ul>
+
+  <div style="margin-top: 40px; padding: 20px; background: #f8f9fa; border-radius: 8px;">
+    <h3>자동화 파이프라인</h3>
+    <p>고통신호 수집 → 제품 선정 → MVP 빌드 → 검증팀 승인 → 발행 (매일 순환)</p>
+  </div>
+</div>
