@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>10조 스튜디오 블로그</title>
-  <meta name="description" content="Daily product creation and market research blog.">
+  <title>{% if page.title %}{{ page.title }} | {% endif %}10조 스튜디오 블로그</title>
+  <meta name="description" content="10조 스튜디오 블로그">
   <link rel="stylesheet" href="/assets/css/style.css">
   <link rel="alternate" type="application/rss+xml" title="10조 스튜디오 블로그" href="/feed.xml">
 </head>
@@ -40,7 +40,7 @@
   </main>
   <footer>
     <div class="container">
-      <p>&copy; 2026 10조 스튜디오 블로그</p>
+      <p>&copy; {{ site.time | date: "%Y" }} 10조 스튜디오 블로그</p>
     </div>
   </footer>
 </body>
